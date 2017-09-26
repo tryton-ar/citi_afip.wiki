@@ -146,7 +146,7 @@ La obligación de presentar la información deberá cumplirse aun cuando no se h
 
 La primera presentación deberá efectuarse durante el mes de junio de 2015 hasta el día de vencimiento fijado para la presentación de la declaración jurada del impuesto al valor agregado del mes de mayo de 2015, y comprende la información correspondiente a los meses de enero y febrero de 2015.
 
-¿Cómo deben informarse en el registro de ventas los comprobantes de servicio telefónico que no poseen punto de venta, dado que dichos comprobantes están excluidos de cumplir con los requisitos de la resolución general 1415?
+* ¿Cómo deben informarse en el registro de ventas los comprobantes de servicio telefónico que no poseen punto de venta, dado que dichos comprobantes están excluidos de cumplir con los requisitos de la resolución general 1415?
 
 El campo punto de venta de los comprobantes "099 - Otros comprobantes que no cumplan con la RG 1415" y "090 - Nota de Crédito. Otros comprobantes que no cumplan con la RG 1415", para el supuesto que no posean punto de venta, se informarán en cero ("00000").
 
